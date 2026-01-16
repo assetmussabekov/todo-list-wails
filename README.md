@@ -47,7 +47,7 @@ frontend/src/
 ### ⚡ Быстрый старт
 ```bash
 # 1. Клонируем репозиторий
-git clone <https://github.com/zzmaga/todo-list-wails>
+git clone <https://github.com/assetmussabekov/todo-list-wails.git>
 cd todo-list-wails
 
 # 2. Устанавливаем Wails
